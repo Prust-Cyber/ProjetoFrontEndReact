@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "empresa": "TechNova",
+    "cargo": "Desenvolvedor Front-End Júnior",
+    "requisitos": ["HTML", "CSS", "JavaScript", "Git", "Responsividade"],
+    "salario": 3500,
+    "modalidade": "Remoto",
+    "experienciaMinima": 0,
+    "tipo": "frontend",
+    "stack": "JavaScript puro",
+    "essenciais": ["HTML", "CSS", "JavaScript"]
+  },
+  {
+    "id": 2,
+    "empresa": "PixelWorks",
+    "cargo": "Front-End Júnior (React)",
+    "requisitos": ["HTML", "CSS", "JavaScript", "React", "Git", "GitHub"],
+    "salario": 4200,
+    "modalidade": "Híbrido",
+    "experienciaMinima": 1,
+    "tipo": "frontend",
+    "stack": "React",
+    "essenciais": ["JavaScript", "React"]
+  },
+  {
+    "id": 3,
+    "empresa": "Vértice Startup",
+    "cargo": "Desenvolvedor Web Júnior",
+    "requisitos": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Testes", "Figma"],
+    "salario": 5000,
+    "modalidade": "Remoto",
+    "experienciaMinima": 2,
+    "tipo": "frontend",
+    "stack": "React + TypeScript",
+    "essenciais": ["JavaScript", "React", "TypeScript"]
+  },
+  {
+    "id": 4,
+    "empresa": "Loja Aurora",
+    "cargo": "Front-End Júnior E-commerce",
+    "requisitos": ["HTML", "CSS", "JavaScript", "Acessibilidade", "SEO", "Git"],
+    "salario": 3200,
+    "modalidade": "Presencial",
+    "experienciaMinima": 0
+  },
+  {
+    "id": 5,
+    "empresa": "Studio Pixel",
+    "cargo": "Desenvolvedor de Landing Pages",
+    "requisitos": ["HTML", "CSS", "Responsividade", "SEO", "Figma"],
+    "salario": 2800,
+    "modalidade": "Remoto",
+    "experienciaMinima": 0
+  },
+  {
+    "id": 6,
+    "empresa": "Banco Horizonte",
+    "cargo": "Analista Front-End Júnior",
+    "requisitos": ["HTML", "CSS", "JavaScript", "Acessibilidade", "Testes", "Git", "GitHub"],
+    "salario": 4800,
+    "modalidade": "Híbrido",
+    "experienciaMinima": 1
+  }
+]
