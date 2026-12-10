@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkillMatch Web – Compatibilidade com vagas de Front-End Júnior</title>
+  <meta name="description" content="Informe suas habilidades e descubra a compatibilidade com vagas de front-end júnior, as habilidades que faltam e o que estudar primeiro.">
+  <link rel="icon" href="./assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/styles/index.style.css">
+  <script type="module" src="./assets/scripts/main.js"></script>
+</head>
+<body>
+  <a class="pular-link" href="#principal">Ir para o conteúdo principal</a>
+
+  <header class="topo">
+    <div class="container topo__conteudo">
+      <div class="marca">
+        <img src="./assets/img/logo.svg" alt="Logotipo do SkillMatch Web" width="40" height="40">
+        <h1 class="marca__nome">SkillMatch Web</h1>
+      </div>
+      <nav aria-label="Navegação principal" class="menu">
+        <a href="#perfil">Perfil</a>
+        <a href="#resultados">Resultados</a>
+        <button type="button" class="botao botao--secundario" id="btn-tema" aria-pressed="false">Tema escuro</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal" class="container">
+    <section id="perfil" class="painel" aria-labelledby="titulo-perfil">
+      <div class="painel__cabecalho">
+        <img src="./assets/img/icone-perfil.svg" alt="" width="48" height="48">
+        <div>
+          <h2 id="titulo-perfil">Seu perfil</h2>
+          <p class="texto-suave">Compare suas habilidades com vagas de front-end júnior. Seu perfil fica salvo neste navegador; não informe dados sensíveis.</p>
+        </div>
+      </div>
+
+      <form id="form-perfil" novalidate>
+        <div class="campos">
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input class="campo__entrada" type="text" id="nome" name="nome" autocomplete="name" required aria-describedby="erro-nome">
+            <p class="campo__erro" id="erro-nome" role="alert"></p>
+          </div>
+
+          <div class="campo">
+            <label for="area">Área de interesse</label>
+            <select class="campo__entrada" id="area" name="area" required aria-describedby="erro-area">
+              <option value="">Selecione…</option>
+              <option value="Front-End">Front-End</option>
+              <option value="Back-End">Back-End</option>
+              <option value="Full Stack">Full Stack</option>
+              <option value="UX/UI">UX/UI</option>
+              <option value="Dados">Dados</option>
+            </select>
+            <p class="campo__erro" id="erro-area" role="alert"></p>
+          </div>
+
+          <div class="campo">
+            <label for="experiencia">Tempo de experiência (anos)</label>
+            <input class="campo__entrada" type="number" id="experiencia" name="experiencia" min="0" max="50" step="0.5" inputmode="decimal" required aria-describedby="erro-experiencia">
+            <p class="campo__erro" id="erro-experiencia" role="alert"></p>
+          </div>
+
+          <div class="campo campo--largo">
+            <label for="habilidades">Habilidades (separadas por vírgula)</label>
+            <input class="campo__entrada" type="text" id="habilidades" name="habilidades" list="sugestoes" placeholder="Ex.: HTML, CSS, JavaScript" required aria-describedby="dica-habilidades erro-habilidades">
+            <datalist id="sugestoes">
+              <option value="HTML"></option>
+              <option value="CSS"></option>
+              <option value="JavaScript"></option>
+              <option value="TypeScript"></option>
+              <option value="React"></option>
+              <option value="Git"></option>
+              <option value="GitHub"></option>
+              <option value="Responsividade"></option>
+              <option value="Acessibilidade"></option>
+              <option value="SEO"></option>
+              <option value="Testes"></option>
+              <option value="Figma"></option>
+            </datalist>
+            <p class="campo__dica" id="dica-habilidades">Use os nomes como nas vagas (ex.: "Acessibilidade", "SEO").</p>
+            <p class="campo__erro" id="erro-habilidades" role="alert"></p>
+          </div>
+        </div>
+
+        <div class="acoes">
+          <button type="submit" class="botao">Analisar compatibilidade</button>
+          <p id="mensagem-perfil" class="texto-suave" role="status"></p>
+        </div>
+      </form>
+    </section>
+
+    <section id="resultados" class="painel" aria-labelledby="titulo-resultados">
+      <h2 id="titulo-resultados">Resultados</h2>
+
+      <div id="estado" class="estado" role="status" hidden></div>
+      <p id="mensagem-final" class="mensagem-final" role="status"></p>
+
+      <div id="resumo-perfil" class="bloco" hidden></div>
+
+      <div class="duas-colunas">
+        <div id="destaque" class="bloco bloco--destaque" hidden></div>
+        <div id="recomendacao" class="bloco" hidden></div>
+      </div>
+
+      <div id="controles" class="controles" hidden>
+        <div class="campo">
+          <label for="ordenacao">Ordenar por</label>
+          <select class="campo__entrada" id="ordenacao">
+            <option value="compatibilidade">Maior compatibilidade</option>
+            <option value="salario">Maior salário</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="modalidade">Modalidade</label>
+          <select class="campo__entrada" id="modalidade">
+            <option value="todas">Todas</option>
+            <option value="remoto">Remoto</option>
+            <option value="hibrido">Híbrido</option>
+            <option value="presencial">Presencial</option>
+          </select>
+        </div>
+      </div>
+
+      <ul id="lista-vagas" class="cards"></ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>SkillMatch Web · Projeto avaliativo do Módulo 01 · Front-End React</p>
+    </div>
+  </footer>
+</body>
+</html>
