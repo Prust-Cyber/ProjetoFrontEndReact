@@ -74,4 +74,7 @@ skillmatch-web/
 
 ## Uso de IA
 
-_Declare aqui, com suas palavras, onde usou IA e o que você testou, mudou e validou._
+_Declaro o uso de ferramentas de IA para ajuda nas etapas de:_
+_planejamento_
+_Revisao de erros_
+_Esclarecimento de duvidas que surgiram._
