@@ -4,9 +4,9 @@ Aplicação web (Single Page) que compara o seu perfil com vagas de **front-end 
 
 É a evolução do mini-projeto **SkillMatch JS** (script de console) para um produto com tela, feito só com HTML, CSS e JavaScript puro.
 
-- **Vídeo de apresentação:** _cole aqui o link_
-- **Kanban (Trello):** _cole aqui o link_
-- **Online (opcional, GitHub Pages):** _cole aqui o link_
+- **Vídeo de apresentação:** __
+- **Kanban (Trello):** _Por preferencia, criei uma planilha e utilizei como kanban. Esta anexado no diretorio "Planejamento"_
+- **Online (opcional, GitHub Pages):** Nao postado de online.
 
 ## Problema que resolve
 
